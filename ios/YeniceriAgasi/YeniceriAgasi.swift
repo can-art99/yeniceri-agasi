@@ -88,7 +88,9 @@ struct OyunGorunumu: UIViewRepresentable {
         #if DEBUG
         ayar.userContentController.addUserScript(WKUserScript(source: "window.hataListesi=[];addEventListener('error',e=>hataListesi.push(String(e.message)));addEventListener('unhandledrejection',e=>hataListesi.push(String(e.reason)))", injectionTime: .atDocumentStart, forMainFrameOnly: true))
         #endif
-        let web = WKWebView(frame: .zero, configuration: ayar)
+        // Pencereye takılmadan yüklenen sayfa ekran katsayısını 1 görebiliyor, o zaman oyun bulanık çizilir. Gerçek değer baştan verilir.
+        ayar.userContentController.addUserScript(WKUserScript(source: "window.CIHAZ_K=\(UIScreen.main.scale)", injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        let web = WKWebView(frame: UIScreen.main.bounds, configuration: ayar)
         web.navigationDelegate = context.coordinator
         web.isOpaque = false
         web.backgroundColor = UIColor(red: 0.231, green: 0.318, blue: 0.439, alpha: 1)
@@ -121,7 +123,7 @@ struct OyunGorunumu: UIViewRepresentable {
         // Çentik ve alt çizgi payı oyuna doğrudan verilir, web tarafı bazen geç öğreniyor.
         private func payBildir() {
             guard let web, let pay = web.window?.safeAreaInsets else { return }
-            web.evaluateJavaScript("(()=>{const p=document.getElementById('pay');if(p)p.style.padding='\(pay.top)px 0 \(pay.bottom)px'})();0", completionHandler: nil)
+            web.evaluateJavaScript("(()=>{const p=document.getElementById('pay');if(p)p.style.padding='\(pay.top)px 0 \(pay.bottom)px';window.CIHAZ_K=\(UIScreen.main.scale)})();0", completionHandler: nil)
         }
 
         private func sesiUyandir() {
@@ -155,7 +157,7 @@ struct OyunGorunumu: UIViewRepresentable {
                  else if(ekran==='ayarlar'){git(Avlu);ayar()}else if(ekran==='olay'){D.olay='sefer';git(Avlu)}else git(OYUN[ekran],1)}
                 await new Promise(r=>setTimeout(r,3000));kaydet();titre(30);
                 let kare=0;const t0=performance.now();await new Promise(r=>{const f=()=>{kare++;performance.now()-t0<3000?requestAnimationFrame(f):r()};f()});
-                return JSON.stringify({ekran,en:innerWidth,boy:innerHeight,H,ust:Math.round(sT),alt:Math.round(sB),kareSn:Math.round(kare/3),yaziTipi:document.fonts.check('60px Rakkas')&&document.fonts.check('700 40px AlegreyaS'),ses:Ses.ac?Ses.ac.state:'yok',kayitSes:Object.keys(Ses.b).length,kayit:(localStorage.getItem(KAYITADI)||'').length,oncekiAcilis:once,hatalar:window.hataListesi});
+                return JSON.stringify({ekran,dpr:devicePixelRatio,cihazK:window.CIHAZ_K,tuval:tv.width,en:innerWidth,boy:innerHeight,H,ust:Math.round(sT),alt:Math.round(sB),kareSn:Math.round(kare/3),yaziTipi:document.fonts.check('60px Rakkas')&&document.fonts.check('700 40px AlegreyaS'),ses:Ses.ac?Ses.ac.state:'yok',kayitSes:Object.keys(Ses.b).length,kayit:(localStorage.getItem(KAYITADI)||'').length,oncekiAcilis:once,hatalar:window.hataListesi});
                 """
                 webView.callAsyncJavaScript(js, arguments: ["ekran": ekran], in: nil, in: .page) { [weak self] sonuc in
                     switch sonuc {
