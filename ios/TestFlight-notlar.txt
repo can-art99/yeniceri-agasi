@@ -1,0 +1,8 @@
+Yeniçeri Ağası'nın ilk deneme sürümü.
+
+- Neferini tasarla, acemi oğlandan yeniçeri ağalığına yüksel.
+- Talimgâhta beş oyun: tokat talimi, kazan nöbeti, mehter nevbeti, gece kolu, çadır baskını.
+- Bıyık her gece uzar, berberde uçlarını burarsın.
+- Hünkârdan her gün bir ferman, bazı sabahlar sefer gibi olaylar.
+
+Denemen için: ayarlardaki "Deneme" bölümünden rütbe atlayabilir, vakti ilerletebilir, olay çıkarabilirsin.

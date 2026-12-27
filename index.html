@@ -1,8 +1,24 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>Yeniçeri • Ocak Simülatörü</title><link rel="stylesheet" href="oyun.css"><link rel="preload" as="image" href="bahar.webp"></head>
-<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="rouge"><stop stop-color="#ea5548" stop-opacity=".57"/><stop offset="1" stop-color="#ea5548" stop-opacity="0"/></radialGradient></defs></svg>
-<main id="game">
-<header id="header"></header>
-<div class="stage"><section id="scene"><div id="portrait"></div><div id="extras"></div></section><section id="paper"><div id="controls"></div></section></div>
-<div id="veil" hidden><section id="modal" role="dialog" aria-modal="true"></section></div>
-<section id="play" hidden></section><div id="toast" role="status"></div>
-</main><script src="art.js"></script><script src="ocak.js"></script><script src="meydan.js"></script></body></html>
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no,maximum-scale=1"><title>Yeniçeri Ağası</title>
+<meta name="claude:search" content="Yeniçeri Ağası: Osmanlı minyatürü görünümünde, telefonda dikey oynanan bir ocak simülasyonu oyunu. Oyuncu neferini tasarlar, bıyık uzatır, tokat talimi, mehter, gece kolu, kazan ve çadır baskını oyunlarını oynar, sefer gibi olaylar yaşar, geceleri karar verir ve acemi oğlandan yeniçeri ağalığına yükselir. Ebru gökyüzü, çini ve sade kemik ve arduvaz mavisi panellerle çizilmiş janissary simulation game.">
+<style>@font-face{font-family:Rakkas;font-weight:400;src:url(font/rakkas-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Rakkas;font-weight:400;src:url(font/rakkas-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:AlegreyaS;font-weight:500;src:url(font/alegreya-sans-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:AlegreyaS;font-weight:500;src:url(font/alegreya-sans-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:AlegreyaS;font-weight:700;src:url(font/alegreya-sans-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:AlegreyaS;font-weight:700;src:url(font/alegreya-sans-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:AlegreyaS;font-weight:800;src:url(font/alegreya-sans-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:AlegreyaS;font-weight:800;src:url(font/alegreya-sans-latin-ext-800-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+
+html,body{margin:0;height:100%;background:#3b5170;overflow:hidden;overscroll-behavior:none}canvas{position:fixed;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;outline:0}#ad{position:fixed;display:none;box-sizing:border-box;border:2px solid #8391a6;border-radius:10px;background:#fffaf0;color:#96303f;font:400 24px Rakkas,serif;text-align:center;padding:0 8px;outline:0;-webkit-user-select:text;user-select:text}#pay{position:fixed;visibility:hidden;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}</style></head>
+<body><div id="pay"></div><canvas id="o" role="img" aria-label="Yeniçeri Ağası oyunu"></canvas><input id="ad" maxlength="14" aria-label="Neferin adı" autocomplete="off" spellcheck="false"><script src="js/cizgi.js"></script>
+<script src="js/kisi.js"></script>
+<script src="js/mekan.js"></script>
+<script src="js/kayitlar.js"></script>
+<script src="js/ses.js"></script>
+<script src="js/marslar.js"></script>
+<script src="js/yigit.js"></script>
+<script src="js/oyun.js"></script>
+<script src="js/olay.js"></script>
+<script src="js/oyunlar.js"></script>
+<script src="js/mermer.js"></script>
+<script src="js/baslat.js"></script></body></html>

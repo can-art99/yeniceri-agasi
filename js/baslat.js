@@ -1,0 +1,1 @@
+boyutla(); Promise.all([document.fonts.load('60px Rakkas', 'Ağğşİ'), document.fonts.load('800 40px AlegreyaS', 'ığşİ'), document.fonts.load('700 40px AlegreyaS', 'ığşİ'), document.fonts.load('500 40px AlegreyaS', 'ığşİ')]).catch(() => { }).then(() => { sahne = Giris; Giris.gir(); requestAnimationFrame(dongu); });
