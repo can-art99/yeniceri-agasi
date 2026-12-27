@@ -14,7 +14,7 @@ Derleme adımı yok, `index.html` bir web sunucusundan doğrudan açılır. İnt
 | `mekan.js` | Arka planlar ve yapılar |
 | `kayitlar.js`, `ses.js` | Ses kayıtları (`ses-paket.py` yazar), zurna ve titreşim |
 | `carsi.js` | Kapalıçarşı, kuşam, erzak ve günlük giriş hakkı |
-| `marslar.js` | Üç marşın perdeleri, usulleri |
+| `marslar.js` | Yedi marşın perdeleri, usulleri |
 | `oyun.js` | Durum, ekran motoru, açılış, ana ekran, rütbeler, ocak başı, ayarlar |
 | `olay.js` | Karakter ekranı, tarihsel olaylar, sefer, çadır baskını |
 | `oyunlar.js` | Tokat düellosu, mehter, gece kolu, kazan, berber |
@@ -29,7 +29,7 @@ Her değişiklikte uygulama derlenir ve simülatörde ekran ekran açılır. Yü
 ## Kaynaklar
 
 - **Sesler:** Kenney, OpenGameArt, Freesound kayıtları, CC0 (github.com/ChrisWu132/game-sfx derlemesi).
-- **Müzikler:** Sefer Yolu (giriş) ve Ocak Yolu (oyun) bu oyun için bestelendi, `muzik/` klasöründeki kodla üretilir.
+- **Müzikler:** Ocak Yolu (giriş), Sefer Yolu (oyun) ve Cenk Havası (çadır baskını) bu oyun için bestelendi, `muzik/` klasöründeki kodla üretilir.
 - **Marşlar:** Ceddin Deden (İsmail Hakkı Bey ö. 1927, Ali Rıza Bey ö. 1934), Gafil Ne Bilir (İsmail Hakkı Bey) ve Yürük Semai (Zurnazen İbrahim Ağa, 17. yy). Ezgiler kamu malıdır. Düzenleme ve seslendirme bu oyuna aittir (`js/marslar.js`), ses kaydı kullanılmaz. Ezgiler SymbTr arşivindeki notalarla karşılaştırıldı, dosyaları oyunda yer almaz.
 - **Yazı tipleri:** Rakkas, Alegreya Sans (SIL OFL, `font/`).
 

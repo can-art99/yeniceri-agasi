@@ -1,7 +1,9 @@
 Bu sürümde yeni:
 
-- Müzik geldi: girişte Sefer Yolu, oyunda Ocak Yolu. Ayarlardan kapanır.
-- Çarşı artık alttaki sekmelerden biri, Berber de orada. Kışla ekranı sadeleşti.
-- 18 başarım: Ağalık sekmesindeki "Başarımlar" düğmesinde. Açıldıkça akçe kazandırır.
-- Tokat, davul, alışveriş ve terfi için ayrı titreşimler.
-- Ortam sesleri kısıldı.
+- Yeni oyun: Cibali Yangını. Tulumbayla üç evi kurtar, rüzgâra dikkat et.
+- Çadır Baskını: kendi cenk havası, gerçek kılıç sesleri, Bizans şövalyeleri.
+- Mehtere dört marş eklendi: Plevne, Beyatî Semai, Estergon Kalesi, Cenk Havası.
+- Olaylar 17'den 34'e çıktı. Altısına kendin girip oynuyorsun.
+- Rütbe atlamak yavaşladı, ağalık artık yaklaşık bir ay sürüyor.
+- Giriş ve oyun müzikleri yer değiştirdi.
+- Ayarlar ekranı baştan düzenlendi.

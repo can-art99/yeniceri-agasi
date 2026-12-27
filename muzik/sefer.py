@@ -47,5 +47,6 @@ def yap(ad, k, plan, W): # W: usul, savaş, zurna ağırlığı
                 for j in range(8): nak(iz, tm + 4 * k + j * k / 2, (.06 + .03 * j) * us, .1); kos(iz, tm + 4 * k + j * k / 2, (.08 + .035 * j) * us)
         t += n * O
     dem(iz, 0, T, (305 - 106, 336 - 106), .06); iz.x = np.stack([sosfilt(butter(2, 62, 'high', fs=SR, output='sos'), c) for c in iz.x.T], 1); iz.x -= .42 * np.stack([lp(c, 135, 1) for c in iz.x.T], 1); bitir(iz, ad, .24)
-yap('5 Ocak Yolu', .3, [('g', 0), ('a', 1), ('b', 2), ('a', 2), ('c', 2)], (.85, .8, .9))
-yap('6 Sefer Yolu', .262, [('g', 1), ('b', 2), ('c', 3), ('a', 2), ('b', 3)], (1.1, 1.15, 1.1))
+if __name__ == '__main__':
+    yap('5 Ocak Yolu', .3, [('g', 0), ('a', 1), ('b', 2), ('a', 2), ('c', 2)], (.85, .8, .9))
+    yap('6 Sefer Yolu', .262, [('g', 1), ('b', 2), ('c', 3), ('a', 2), ('b', 3)], (1.1, 1.15, 1.1))
