@@ -1,8 +1,6 @@
 Bu sürümde yeni:
 
-- Mehter baştan yapıldı: davul, nakkare, tef ve zil. Her vuruş ezginin bir notasına denk gelir, iki parmakla çalınır.
-- Yedi marş daha keskin çalgılarla yeniden kaydedildi.
-- Yeni oyun: Yağlı Güreş. Kavra, rakibin gittiği yöne kaydır, künde at.
-- Yeni oyun: Lağımcı. Surun altına tünel kaz, düşmanı dinle, barutu patlat.
-- İki yeni olay: Kale kuşatması ve Er meydanı. İkisi de oynanıyor.
-- Talimgâh resimli kartlara geçti.
+- Mehterde iki çalış: "Tek çalgı"da her marşın kendi çalgısı var (davul, tef, zil, nakkare), "Dört çalgı"da hepsi birden. Marş seçerken değiştir.
+- Yeni oyun: Cirit. At üstünde rakibin önüne at, geleni havada yakala.
+- Yeni oyun: Tüfek Talimi. Fitil geç patlar, testileri kır, sırayla doldur.
+- Vakti gelmeyen oyunların ilk ikisi yarım, sonrası az ödül verir.
