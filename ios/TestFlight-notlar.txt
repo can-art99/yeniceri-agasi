@@ -1,10 +1,7 @@
 Bu sürümde yeni:
 
-- İlk açılıştaki bulanık görüntü düzeltildi.
-- Yeniçeri Ağası yeni neferi karşılıyor ve oyunu tanıtıyor. Ayarlar'daki "Ağanın tanıtımı" ile yeniden izlenir.
-- Üstte kökenin ve adın birlikte yazıyor: Arnavut Ali gibi.
-- Bıyık yeniden çizildi, yüze oturuyor. Dört biçim: burma, pala, sarkık, kaytan.
-- Karakter ekranında yüz ve bıyık seçerken yakın görünüm.
-- Her sekmenin kendi sesi var: kös, kılıç, çevgân, düm tek.
-- Yeni logo.
-- Mehter Nevbetinde gerçek marşlar: Ceddin Deden, Gafil Ne Bilir ve 17. yüzyıldan bir Yürük Semai.
+- Bulanık görüntü düzeltildi: oyun artık telefonun tam çözünürlüğünde çiziliyor.
+- Tokat talimi baştan kuruldu: basılı tut, ibre altına gelince bırak. Rakiplerle de aynı.
+- Uygulamadan çıkıp dönünce ses geri geliyor.
+- Kazan, mehter, gece kolu, baskın ve berber yumuşatıldı. Üst üste kaybedersen oyun biraz kolaylaşır.
+- Bütün sekmelerin geçiş sesi Hünkâr'daki ses oldu.

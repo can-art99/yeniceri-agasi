@@ -108,14 +108,18 @@ struct OyunGorunumu: UIViewRepresentable {
     final class Koordinator: NSObject, WKNavigationDelegate {
         weak var web: WKWebView?
         let titresim = Titresim()
+        private var arkadaydi = false
 
         override init() {
             super.init()
             let merkez = NotificationCenter.default
             merkez.addObserver(forName: UIApplication.didBecomeActiveNotification, object: nil, queue: .main) { [weak self] _ in self?.sesiUyandir() }
+            merkez.addObserver(forName: UIApplication.didEnterBackgroundNotification, object: nil, queue: .main) { [weak self] _ in self?.arkadaydi = true }
+            merkez.addObserver(forName: AVAudioSession.mediaServicesWereResetNotification, object: nil, queue: .main) { [weak self] _ in self?.arkadaydi = true; self?.sesiUyandir() }
             merkez.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { [weak self] not in
                 guard let ham = not.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
                       AVAudioSession.InterruptionType(rawValue: ham) == .ended else { return }
+                self?.arkadaydi = true
                 self?.sesiUyandir()
             }
         }
@@ -128,8 +132,16 @@ struct OyunGorunumu: UIViewRepresentable {
 
         private func sesiUyandir() {
             payBildir()
-            try? AVAudioSession.sharedInstance().setActive(true)
-            web?.evaluateJavaScript("typeof Ses!=='undefined'&&Ses.uyan();0", completionHandler: nil)
+            let oturum = AVAudioSession.sharedInstance()
+            try? oturum.setCategory(.ambient)
+            try? oturum.setActive(true)
+            // Arka plandan dönünce web tarafındaki ses motoru susabiliyor, o yüzden yeniden kurulur.
+            let is_ = arkadaydi ? "yenile" : "uyan"
+            web?.evaluateJavaScript("typeof Ses!=='undefined'&&Ses.\(is_)();0", completionHandler: nil)
+            #if DEBUG
+            if arkadaydi { donusDene() }
+            #endif
+            arkadaydi = false
         }
 
         func ac(_ web: WKWebView) {
@@ -146,6 +158,14 @@ struct OyunGorunumu: UIViewRepresentable {
         }
 
         #if DEBUG
+        // Uygulamadan çıkıp dönünce gerçekten ses çıkıyor mu: davul çalınır, çıkış dalgasının tepesi ölçülür.
+        private func donusDene() {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self] in
+                let js = "const a=Ses.ac.createAnalyser();Ses.ana.connect(a);const d=new Float32Array(2048);let m=0;const t0=Ses.ac.currentTime;Ses.cal('davul',.6,{i:0});for(let i=0;i<30;i++){await new Promise(r=>setTimeout(r,30));a.getFloatTimeDomainData(d);for(const x of d)m=Math.max(m,Math.abs(x))}return JSON.stringify({durum:Ses.ac.state,saat:Ses.ac.currentTime>t0,sesVar:m>.02,tuval:tv.width})"
+                self?.web?.callAsyncJavaScript(js, arguments: [:], in: nil, in: .page) { print("DONUS", $0); fflush(stdout) }
+            }
+        }
+
         // Simülatör denemesi: SAHNE ortam değişkenindeki ekranı açar; kayıt, ses, yazı tipi ve hataları derleme kaydına yazar.
         private func dene(_ webView: WKWebView) {
             let ekran = ProcessInfo.processInfo.environment["SAHNE"] ?? "giris"

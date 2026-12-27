@@ -7,6 +7,9 @@ on:
     paths: ['index.html', 'js/**', 'font/**', 'ios/**', '.github/workflows/ios.yml', '.github/scripts/**']
   workflow_dispatch:
     inputs:
+      mac:
+        description: 'Hangi Mac'
+        default: macos-15
       ekranlar:
         description: 'Simülatörde açılacak ekranlar'
         default: 'giris giris kisla'
@@ -19,7 +22,7 @@ env:
   BUNDLE_ID: com.canart99.yeniceri
 jobs:
   derle:
-    runs-on: macos-15-intel
+    runs-on: ${{ inputs.mac || 'macos-15-intel' }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
@@ -63,6 +66,9 @@ jobs:
             xcrun simctl io "$id" screenshot "ekran/$s.png"
             cat "$c"
           done
+          # Uygulamadan çık, geri dön: ses geliyor mu
+          xcrun simctl launch "$id" com.apple.Preferences; sleep 6
+          xcrun simctl launch "$id" "$BUNDLE_ID"; sleep 8; cat "$c"; grep -q '"sesVar\":true\|sesVar.*true' "$c" || echo 'UYARI: dönüşte ses ölçülemedi'
           # Netlik: ekran görüntüsü gerçekten tam çözünürlükte mi çizilmiş
           python3 -m venv "$RUNNER_TEMP/v" && "$RUNNER_TEMP/v/bin/pip" -q install pillow numpy
           "$RUNNER_TEMP/v/bin/python" .github/scripts/netlik.py ekran/giris.png
