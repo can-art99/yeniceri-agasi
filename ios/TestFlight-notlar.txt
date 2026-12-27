@@ -1,9 +1,8 @@
 Bu sürümde yeni:
 
-- Yeni oyun: Cibali Yangını. Tulumbayla üç evi kurtar, rüzgâra dikkat et.
-- Çadır Baskını: kendi cenk havası, gerçek kılıç sesleri, Bizans şövalyeleri.
-- Mehtere dört marş eklendi: Plevne, Beyatî Semai, Estergon Kalesi, Cenk Havası.
-- Olaylar 17'den 34'e çıktı. Altısına kendin girip oynuyorsun.
-- Rütbe atlamak yavaşladı, ağalık artık yaklaşık bir ay sürüyor.
-- Giriş ve oyun müzikleri yer değiştirdi.
-- Ayarlar ekranı baştan düzenlendi.
+- Mehter baştan yapıldı: davul, nakkare, tef ve zil. Her vuruş ezginin bir notasına denk gelir, iki parmakla çalınır.
+- Yedi marş daha keskin çalgılarla yeniden kaydedildi.
+- Yeni oyun: Yağlı Güreş. Kavra, rakibin gittiği yöne kaydır, künde at.
+- Yeni oyun: Lağımcı. Surun altına tünel kaz, düşmanı dinle, barutu patlat.
+- İki yeni olay: Kale kuşatması ve Er meydanı. İkisi de oynanıyor.
+- Talimgâh resimli kartlara geçti.
