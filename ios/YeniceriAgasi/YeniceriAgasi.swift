@@ -97,6 +97,11 @@ struct OyunGorunumu: UIViewRepresentable {
         web.scrollView.contentInsetAdjustmentBehavior = .never
         web.scrollView.isScrollEnabled = false
         web.scrollView.bounces = false
+        // Klavye açılınca sayfa kaymasın ve küçülmesin, oyun yerinde kalsın.
+        web.scrollView.delegate = context.coordinator
+        for ad in [UIResponder.keyboardWillShowNotification, UIResponder.keyboardWillHideNotification, UIResponder.keyboardWillChangeFrameNotification, UIResponder.keyboardDidChangeFrameNotification] {
+            NotificationCenter.default.removeObserver(web, name: ad, object: nil)
+        }
         web.allowsLinkPreview = false
         context.coordinator.web = web
         context.coordinator.ac(web)
@@ -105,7 +110,11 @@ struct OyunGorunumu: UIViewRepresentable {
 
     func updateUIView(_ web: WKWebView, context: Context) {}
 
-    final class Koordinator: NSObject, WKNavigationDelegate {
+    final class Koordinator: NSObject, WKNavigationDelegate, UIScrollViewDelegate {
+        func scrollViewDidScroll(_ kaydirma: UIScrollView) {
+            if kaydirma.contentOffset != .zero { kaydirma.contentOffset = .zero }
+        }
+
         weak var web: WKWebView?
         let titresim = Titresim()
         private var arkadaydi = false

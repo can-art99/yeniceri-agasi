@@ -1,3 +1,6 @@
 Bu sürümde yeni:
 
-- Bulanık görüntü düzeltildi.
+- Açılış ekranı yeniden çizildi.
+- İsim yazarken ekran kaymıyor, isim öbür satırlarla aynı görünüyor ve yanında zar var.
+- Bıyıksız seçeneği geldi. Berberde bıyık biçimi istediğin zaman değişiyor.
+- Kıyafet seçerken nefer baştan ayağa görünüyor, renk düğmeleri dokunuşu kaçırmıyor.
