@@ -1,3 +1,8 @@
 Bu sürümde yeni:
 
-- Açılış ekranında kırmızı kaftanlı iki yeniçeri, ellerinde kılıçla kışlanın kapısında nöbet tutuyor. Bayraklar açıkta.
+- Kapalıçarşı açıldı: akçeyle kaftan, tüy, kürk, kabza ve erzak alınır. Kışladaki "Çarşı" düğmesinden girilir.
+- Her oyuna günde bir giriş hakkı var. Üç yıldız alamazsan yarını bekle.
+- Tokat, kazan, mehter, gece kolu ve baskın zorlaştı.
+- Vakti gelmeyen oyun yarım ödül verir.
+
+Denemek için: Ayarlar, Deneme, "Hakları yenile, 300 akçe".

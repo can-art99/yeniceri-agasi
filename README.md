@@ -13,6 +13,7 @@ Derleme adımı yok, `index.html` bir web sunucusundan doğrudan açılır. İnt
 | `yigit.js` | Oyuncunun gövdesi, kolları, elleri. Duruş mizaçtan, kıyafet rütbeden gelir |
 | `mekan.js` | Arka planlar ve yapılar |
 | `kayitlar.js`, `ses.js` | Ses kayıtları (`ses-paket.py` yazar), zurna ve titreşim |
+| `carsi.js` | Kapalıçarşı, kuşam, erzak ve günlük giriş hakkı |
 | `marslar.js` | Üç marşın perdeleri, usulleri |
 | `oyun.js` | Durum, ekran motoru, açılış, ana ekran, rütbeler, ocak başı, ayarlar |
 | `olay.js` | Karakter ekranı, tarihsel olaylar, sefer, çadır baskını |
