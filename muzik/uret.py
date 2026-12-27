@@ -107,5 +107,5 @@ def sabah(): # özgün: hüseyni seyir, ağır
         vur(iz, m * 4, 'd', .34); vur(iz, m * 4 + 2.5, 't', .14); vur(iz, m * 4 + 3, 'd', .2)
         if m % 2: kanun(iz, [(P['A4'], .12), (P['C5'], .12), (P['E5'], .12), (P['A5'], .3)], m * 4 + 3.2, .16, 0, .35, 9)
     bitir(iz, '4 Ocak Sabahi', .34)
-import sys
-for f in (katibim, gulnihal, cecen, sabah): f()
+if __name__ == "__main__":
+    for f in (katibim, gulnihal, cecen, sabah): f()

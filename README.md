@@ -29,6 +29,7 @@ Her değişiklikte uygulama derlenir ve simülatörde ekran ekran açılır. Yü
 ## Kaynaklar
 
 - **Sesler:** Kenney, OpenGameArt, Freesound kayıtları, CC0 (github.com/ChrisWu132/game-sfx derlemesi).
+- **Müzikler:** Sefer Yolu (giriş) ve Ocak Yolu (oyun) bu oyun için bestelendi, `muzik/` klasöründeki kodla üretilir.
 - **Marşlar:** Ceddin Deden (İsmail Hakkı Bey ö. 1927, Ali Rıza Bey ö. 1934), Gafil Ne Bilir (İsmail Hakkı Bey) ve Yürük Semai (Zurnazen İbrahim Ağa, 17. yy). Ezgiler kamu malıdır. Düzenleme ve seslendirme bu oyuna aittir (`js/marslar.js`), ses kaydı kullanılmaz. Ezgiler SymbTr arşivindeki notalarla karşılaştırıldı, dosyaları oyunda yer almaz.
 - **Yazı tipleri:** Rakkas, Alegreya Sans (SIL OFL, `font/`).
 

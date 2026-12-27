@@ -1,6 +1,7 @@
 Bu sürümde yeni:
 
-- Çarşı artık alttaki sekmelerden biri. Kapalıçarşı ve Berber orada, kışla ekranı sadeleşti.
+- Müzik geldi: girişte Sefer Yolu, oyunda Ocak Yolu. Ayarlardan kapanır.
+- Çarşı artık alttaki sekmelerden biri, Berber de orada. Kışla ekranı sadeleşti.
 - 18 başarım: Ağalık sekmesindeki "Başarımlar" düğmesinde. Açıldıkça akçe kazandırır.
-- Tokat, davul, düello, alışveriş ve terfi için ayrı titreşimler.
+- Tokat, davul, alışveriş ve terfi için ayrı titreşimler.
 - Ortam sesleri kısıldı.
