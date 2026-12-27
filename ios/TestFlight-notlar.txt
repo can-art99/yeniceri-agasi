@@ -7,3 +7,4 @@ Bu sürümde yeni:
 - Karakter ekranında yüz ve bıyık seçerken yakın görünüm.
 - Her sekmenin kendi sesi var: kös, kılıç, çevgân, düm tek.
 - Yeni logo.
+- Mehter Nevbetinde gerçek marşlar: Ceddin Deden, Gafil Ne Bilir ve 17. yüzyıldan bir Yürük Semai.
