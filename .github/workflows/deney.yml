@@ -1,0 +1,26 @@
+name: Netlik deneyi
+on: { workflow_dispatch: { inputs: { mac: { default: macos-15 }, cihaz: { default: 'iPhone 17 Pro' } } } }
+permissions: { contents: read }
+jobs:
+  deney:
+    runs-on: ${{ inputs.mac }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -uo pipefail
+          (python3 -m venv "$RUNNER_TEMP/v" && "$RUNNER_TEMP/v/bin/pip" -q install pillow numpy) &
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | grep -vi beta | sort -V | tail -1)"; xcodebuild -version
+          id=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];L=[(k,x) for k in sorted(d,reverse=True) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')];L.sort(key=lambda t:'Pro' not in t[1]['name'] or 'Max' in t[1]['name']);print(L[0][1]['udid']);print(L[0][0],L[0][1]['name'],file=sys.stderr)")
+          xcrun simctl boot "$id" &
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/xg.zip" https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip && unzip -q "$RUNNER_TEMP/xg.zip" -d "$RUNNER_TEMP"
+          (cd ios && "$RUNNER_TEMP/xcodegen/bin/xcodegen" generate)
+          xcodebuild -quiet -project ios/YeniceriAgasi.xcodeproj -scheme YeniceriAgasi -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/sim" CODE_SIGNING_ALLOWED=NO build
+          wait; xcrun simctl bootstatus "$id" -b | tail -1
+          xcrun simctl install "$id" "$RUNNER_TEMP/sim/Build/Products/Debug-iphonesimulator/YeniceriAgasi.app"
+          for v in A B C D E; do
+            c="$RUNNER_TEMP/$v.txt"; rm -f "$c"
+            SIMCTL_CHILD_VARYANT=$v xcrun simctl launch --terminate-running-process --stdout="$c" "$id" com.canart99.yeniceri
+            for _ in $(seq 1 60); do grep -q DENEY "$c" 2>/dev/null && break; sleep 2; done
+            cat "$c"; xcrun simctl io "$id" screenshot "$RUNNER_TEMP/$v.png" 2>/dev/null; "$RUNNER_TEMP/v/bin/python" .github/scripts/izgara.py "$RUNNER_TEMP/$v.png"
+          done

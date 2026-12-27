@@ -170,6 +170,20 @@ struct OyunGorunumu: UIViewRepresentable {
         private func dene(_ webView: WKWebView) {
             let ekran = ProcessInfo.processInfo.environment["SAHNE"] ?? "giris"
             DispatchQueue.main.asyncAfter(deadline: .now() + 4) {
+                let vary = ProcessInfo.processInfo.environment["VARYANT"] ?? ""
+                if !vary.isEmpty {
+                    let deney = """
+                    const b=document.body.style,v=vary;
+                    if(v!=='A'){document.documentElement.style.cssText='position:fixed;inset:0;width:100%';b.position='fixed';b.inset='0';b.width='100%';const s=document.createElement('style');s.textContent='#o{position:absolute!important}';document.head.append(s)}
+                    if(v==='C'){document.getElementById('ad').remove()}
+                    if(v==='D'){document.querySelector('meta[name=viewport]').content='width=1206,initial-scale=0.333333,minimum-scale=0.333333,maximum-scale=0.333333,viewport-fit=cover,user-scalable=no'}
+                    if(v==='E'){tv.style.willChange='transform'}
+                    await new Promise(r=>setTimeout(r,1500));boyutla();await new Promise(r=>setTimeout(r,2500));const q=tv.getBoundingClientRect();
+                    return JSON.stringify({v,dpr:devicePixelRatio,en:innerWidth,tuval:tv.width,kutu:[q.x,q.y,q.width,q.height],vv:visualViewport.scale})
+                    """
+                    webView.callAsyncJavaScript(deney, arguments: ["vary": vary], in: nil, in: .page) { print("DENEY", $0); fflush(stdout) }
+                    return
+                }
                 let js = """
                 const once=localStorage.getItem('deneme');localStorage.setItem('deneme','1');Ses.uyan();
                 if(ekran!=='giris'){D={...YENI(),giris:true,gun:3,rutbe:3,cm:5,nam:130,bilek:9,akce:60,kiv:.5,k:{...KIM0,ad:'Yusuf',miz:2}};
