@@ -1,8 +1,9 @@
-Yeniçeri Ağası'nın ilk deneme sürümü.
+Bu sürümde yeni:
 
-- Neferini tasarla, acemi oğlandan yeniçeri ağalığına yüksel.
-- Talimgâhta beş oyun: tokat talimi, kazan nöbeti, mehter nevbeti, gece kolu, çadır baskını.
-- Bıyık her gece uzar, berberde uçlarını burarsın.
-- Hünkârdan her gün bir ferman, bazı sabahlar sefer gibi olaylar.
-
-Denemen için: ayarlardaki "Deneme" bölümünden rütbe atlayabilir, vakti ilerletebilir, olay çıkarabilirsin.
+- İlk açılıştaki bulanık görüntü düzeltildi.
+- Yeniçeri Ağası yeni neferi karşılıyor ve oyunu tanıtıyor. Ayarlar'daki "Ağanın tanıtımı" ile yeniden izlenir.
+- Üstte kökenin ve adın birlikte yazıyor: Arnavut Ali gibi.
+- Bıyık yeniden çizildi, yüze oturuyor. Dört biçim: burma, pala, sarkık, kaytan.
+- Karakter ekranında yüz ve bıyık seçerken yakın görünüm.
+- Her sekmenin kendi sesi var: kös, kılıç, çevgân, düm tek.
+- Yeni logo.

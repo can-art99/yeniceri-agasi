@@ -10,7 +10,7 @@ S = {  # ad: [(dosya, süre, ek süzgeç)]
  'davul': [('opengameart/drum-%d' % i, .7, '') for i in (1, 2, 3, 4, 5)],
  'zil': [('freesound/tambourine-%d' % i, .5, '') for i in (1, 3)],
  'para': [('rpg-audio/handleCoins', .8, ''), ('rpg-audio/handleCoins2', .8, '')],
- 'sayfa': [('opengameart/page_turn-%d' % i, .7, '') for i in (1, 2)],
+ 'kilic': [('rpg-audio/drawKnife%d' % i, .5, '') for i in (1, 2, 3)],
  'kapi': [('rpg-audio/doorOpen_1', .8, ''), ('rpg-audio/doorClose_1', .7, '')],
  'adim': [('rpg-audio/footstep0%d' % i, .25, '') for i in (0, 2, 4, 6)],
  'sap': [('opengameart/splash-%d' % i, .6, '') for i in (4, 5)],
