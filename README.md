@@ -28,7 +28,7 @@ Her değişiklikte uygulama derlenir ve simülatörde ekran ekran açılır. Yü
 ## Kaynaklar
 
 - **Sesler:** Kenney, OpenGameArt, Freesound kayıtları, CC0 (github.com/ChrisWu132/game-sfx derlemesi).
-- **Marşlar:** Ceddin Deden (İsmail Hakkı Bey, Kaptanzade Ali Rıza Bey), Gafil Ne Bilir (İsmail Hakkı Bey), Yürük Semai (Zurnazen İbrahim Ağa). Nota verisi [SymbTr](https://github.com/MTG/SymbTr), CC BY-NC-SA 4.0; kısaltıldı. **Bu lisans ticari kullanıma izin vermez: App Store'da yayımlamadan önce `js/marslar.js` başka bir kaynaktan yazılmalı.**
+- **Marşlar:** Ocak Marşı, Sefer Semaisi ve Zafer Nevbeti bu oyun için bestelendi (`js/marslar.js`). Usuller geleneksel mehter usulleridir.
 - **Yazı tipleri:** Rakkas, Alegreya Sans (SIL OFL, `font/`).
 
 Repodaki önceki sürüm `eski-surum` dalında durur.
