@@ -1,7 +1,3 @@
 Bu sürümde yeni:
 
-- Bulanık görüntü düzeltildi: oyun artık telefonun tam çözünürlüğünde çiziliyor.
-- Tokat talimi baştan kuruldu: basılı tut, ibre altına gelince bırak. Rakiplerle de aynı.
-- Uygulamadan çıkıp dönünce ses geri geliyor.
-- Kazan, mehter, gece kolu, baskın ve berber yumuşatıldı. Üst üste kaybedersen oyun biraz kolaylaşır.
-- Bütün sekmelerin geçiş sesi Hünkâr'daki ses oldu.
+- Bulanık görüntü düzeltildi.

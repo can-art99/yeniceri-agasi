@@ -1,5 +1,5 @@
 name: Netlik deneyi
-on: { workflow_dispatch: { inputs: { mac: { default: macos-15 }, cihaz: { default: 'iPhone 17 Pro' } } } }
+on: { workflow_dispatch: { inputs: { mac: { default: macos-26 }, cihaz: { default: 'iPhone 17 Pro' } } } }
 permissions: { contents: read }
 jobs:
   deney:
@@ -18,7 +18,7 @@ jobs:
           xcodebuild -quiet -project ios/YeniceriAgasi.xcodeproj -scheme YeniceriAgasi -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/sim" CODE_SIGNING_ALLOWED=NO build
           wait; xcrun simctl bootstatus "$id" -b | tail -1
           xcrun simctl install "$id" "$RUNNER_TEMP/sim/Build/Products/Debug-iphonesimulator/YeniceriAgasi.app"
-          for v in A B C D E; do
+          for v in A; do
             c="$RUNNER_TEMP/$v.txt"; rm -f "$c"
             SIMCTL_CHILD_VARYANT=$v xcrun simctl launch --terminate-running-process --stdout="$c" "$id" com.canart99.yeniceri
             for _ in $(seq 1 60); do grep -q DENEY "$c" 2>/dev/null && break; sleep 2; done
