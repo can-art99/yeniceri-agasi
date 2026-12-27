@@ -196,7 +196,7 @@ struct OyunGorunumu: UIViewRepresentable {
                 let js = """
                 const once=localStorage.getItem('deneme');localStorage.setItem('deneme','1');Ses.uyan();
                 if(ekran!=='giris'){D={...YENI(),giris:true,gun:3,rutbe:3,cm:5,nam:130,bilek:9,akce:60,kiv:.5,k:{...KIM0,ad:'Yusuf',miz:2}};
-                 if(ekran==='kisla')git(Avlu);else if(ekran==='talim'){Avlu.tab=1;git(Avlu)}else if(ekran==='hunkar'){Avlu.tab=2;git(Avlu)}else if(ekran==='yarat')git(Yarat);else if(ekran==='berber')git(Berber);else if(ekran==='ocak')git(OcakBasi);
+                 if(ekran==='kisla')git(Avlu);else if(ekran==='talim'){Avlu.tab=1;git(Avlu)}else if(ekran==='hunkar'){Avlu.tab=3;git(Avlu)}else if(ekran==='yarat')git(Yarat);else if(ekran==='berber')git(Berber);else if(ekran==='ocak')git(OcakBasi);
                  else if(ekran==='ayarlar'){git(Avlu);ayar()}else if(ekran==='olay'){D.olay='sefer';git(Avlu)}else git(OYUN[ekran],1)}
                 await new Promise(r=>setTimeout(r,3000));kaydet();titre(30);
                 let kare=0;const t0=performance.now();await new Promise(r=>{const f=()=>{kare++;performance.now()-t0<3000?requestAnimationFrame(f):r()};f()});
