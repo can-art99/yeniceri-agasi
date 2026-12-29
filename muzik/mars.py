@@ -19,17 +19,15 @@ for q in (M if '--calgi' not in sys.argv else []):
     for j in range(q['n']): nak(iz, BAS + j * u, .2, .2)
     for j, s in q['V']: (nak(iz, BAS + j * u, .4) if s else kos(iz, BAS + j * u, .7))
     keskin(iz, L, t0, .27, .1); keskin(iz, L, t0 + .008, .11, -.35, 0, .004); keskin(iz, L, t0, .09, .3, -1); kanun(iz, L, t0, .2, 0, .2, 9)
-    # vurgu: usulün her vuruşunda bütün saz, o an çalan perdeye birlikte basar. Oyuncunun davulu tam bu vurgunun üstüne oturur
+    # vurgu: oyuncunun vuracağı her notada bütün saz zurnayla birlikte aynı perdeye basar. Davul tam bu vurgunun üstüne oturur
     on, t = [], 0
-    for p, d in L: on.append((t, p)); t += d
-    vur_ = {j: (1., s) for j, s in q['V']}
-    for j, s in q['D']: vur_.setdefault(j, (.5, s))
-    R_ = round(T / bar)
-    for m in range(R_):
-        for j, (g, s) in sorted(vur_.items()):
-            tt = m * bar + j * u; p = [x for a_, x in on if a_ <= tt + .01 and x]; p = p[-1] if p else [x for _, x in on if x][0]; d_ = u * (.95 if s else 1.5)
-            kanun(iz, [(p, d_)], t0 + tt, .42 * g, 0, -.15, 9); kanun(iz, [(p, d_)], t0 + tt, .3 * g, -1, .2, 9); boru(iz, [(p, d_)], t0 + tt, (.3 if s else .46) * g)
-        for j in range(q['n'] * 2): (j % 2 and nak(iz, t0 + m * bar + j * u / 2, .035, .3))
+    for p, d in L: on.append((t, p, d)); t += d
+    for j, g, s in q['K']:
+        tt = j * u; p, d_ = [(x, d) for a_, x, d in on if abs(a_ - tt) < .004][0]; d_ = min(d_, .55)
+        kanun(iz, [(p, d_)], t0 + tt, .46 * g, 0, -.15, 9); kanun(iz, [(p, d_)], t0 + tt, .32 * g, -1, .2, 9); boru(iz, [(p, d_)], t0 + tt, (.32 if s else .46) * g)
+    # arkada çok hafif usul: ölçünün yeri duyulsun ama oyuncunun davulunun önüne geçmesin
+    for m in range(round(T / bar)):
+        for j in range(q['n']): nak(iz, t0 + m * bar + j * u, .05 if j else .09, .3)
         (m % 4 == 0 and zil(iz, t0 + m * bar, .1))
     zil(iz, t0 + T, .2); kos(iz, t0 + T, .7)
     iz.x = np.stack([sosfilt(butter(2, 90, 'high', fs=SR, output='sos'), c) for c in iz.x.T], 1); iz.x += .35 * np.stack([sosfilt(butter(1, 2600, 'high', fs=SR, output='sos'), c) for c in iz.x.T], 1)

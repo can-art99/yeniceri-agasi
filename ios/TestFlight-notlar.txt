@@ -1,11 +1,5 @@
-Cibali Yangını baştan yapıldı:
-- Önce koşu: sandık omuzda, dar sokakta. Kaydırıp yol değiştir, kalabalığa dokunup "Savulun!" diye bağır.
-- Sonra söndürme: bir parmakla hortumu tut, öbürüyle tulumbaya vur. Basınç düşerse su çatıya yetişmiyor.
-- Kurtulmayacak evi kancayla yıkıp ateşin yolunu kesebilirsin. İmdat diyen kilime atlıyor.
+Bu sürümde yeni:
 
-Mehter ikiye ayrıldı:
-- Mehter Nevbeti: tek çalgı. Mehter Takımı: dört çalgı.
-- Vuruşlar artık marşın usulünde, her ölçüde aynı dönüyor. Marşlar bu vuruşlara göre yeniden kaydedildi.
-- Sağ sol karışıklığı giderildi. Mehter meydanı ve takım yeniden çizildi.
-
-Talimgâh üçlü sıraya geçti.
+- Mehter: vuruşlar yine marşın notalarını izliyor. Her ezgi cümlesinin vuruşu başka, müzik de tam o notalarda vurguluyor.
+- Yangın: tulumbacı takımı baştan çizildi.
+- Yangın: koşu ve söndürme sesleri yenilendi. Ayak sesleri, "Savulun!" ve "Yangın var!" bağırışları, kırılan testi, tulumba, çöken ev.
