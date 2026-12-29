@@ -1,3 +1,11 @@
-Bu sürümde yeni:
+Cibali Yangını baştan yapıldı:
+- Önce koşu: sandık omuzda, dar sokakta. Kaydırıp yol değiştir, kalabalığa dokunup "Savulun!" diye bağır.
+- Sonra söndürme: bir parmakla hortumu tut, öbürüyle tulumbaya vur. Basınç düşerse su çatıya yetişmiyor.
+- Kurtulmayacak evi kancayla yıkıp ateşin yolunu kesebilirsin. İmdat diyen kilime atlıyor.
 
-- Ayarlar > Oyun denemesi: bütün oyunları istediğin zorlukta, istediğin kadar oyna. Günlük hakkın yanmaz, ödül yazılmaz.
+Mehter ikiye ayrıldı:
+- Mehter Nevbeti: tek çalgı. Mehter Takımı: dört çalgı.
+- Vuruşlar artık marşın usulünde, her ölçüde aynı dönüyor. Marşlar bu vuruşlara göre yeniden kaydedildi.
+- Sağ sol karışıklığı giderildi. Mehter meydanı ve takım yeniden çizildi.
+
+Talimgâh üçlü sıraya geçti.
