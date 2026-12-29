@@ -1,6 +1,13 @@
 Bu sürümde yeni:
 
-- Mehterde iki çalış: "Tek çalgı"da her marşın kendi çalgısı var (davul, tef, zil, nakkare), "Dört çalgı"da hepsi birden. Marş seçerken değiştir.
-- Yeni oyun: Cirit. At üstünde rakibin önüne at, geleni havada yakala.
-- Yeni oyun: Tüfek Talimi. Fitil geç patlar, testileri kır, sırayla doldur.
-- Vakti gelmeyen oyunların ilk ikisi yarım, sonrası az ödül verir.
+- On oyunun hepsine ışık, gölge, duman, canlı seyirci ve vuruş hissi geldi. Görüntü daha keskin, hareket daha akıcı.
+- Tokat: seri vuruş, son anda kaçış ve bitirici Osmanlı tokadı.
+- Kazan: basamakta parmağını yukarı kaydır, kazanı kaldır.
+- Mehter: uzun notada velvele, seri tutunca coşku.
+- Güreş: künde fırsatında hızlı hızlı vur, kaldır at.
+- Cirit: basılı tutup nişan al. Tam isabet iki sayı.
+- Tüfek: barut fıçısı, tez dolum ve seri.
+- Gece Kolu: hırsız kaçıyor, feneri üstünde tut.
+- Yangın: tulumbayı sen pompala, pencereden imdat diyeni kurtar.
+- Baskın: yanan ok at. Atlı, kalkanlı ve komutan geliyor.
+- Lağımcı: yakın kamera ve altın küpleri.
