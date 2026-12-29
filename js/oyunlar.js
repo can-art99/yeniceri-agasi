@@ -4,7 +4,7 @@ const kolay = id => Math.min(2, (D.yen || (D.yen = {}))[id] || 0) + (D.erz && D.
 // kuvvet halkası: ibre dolar ve geri iner. a-b altın bölge
 const salin = (t, per) => { const q = t / per % 2; return (q < 1 ? q : 2 - q) * 1.2; };
 function halka(x, y, r, k, a, b, on) { const A = v => (.75 + v / 1.3 * 1.5) * Math.PI; g.lineCap = 'round'; for (const [v0, v1, c, w] of [[0, 1.3, 'rgba(34,28,56,.78)', 40], [0, 1.3, '#efe6d6', 26], [0, k, '#c98a78', 26], [a, b, on ? '#ffd75e' : R.altin, on ? 34 : 28]]) { if (v1 - v0 < .02) continue; g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.arc(x, y, r, A(v0), A(v1)); g.stroke(); } const q = A(k); F(`${x + Math.cos(q) * (r - 34)},${y + Math.sin(q) * (r - 34)} ${x + Math.cos(q) * (r + 34)},${y + Math.sin(q) * (r + 34)}`, 15, R.nar); }
-const bitir = (id, yz, L, soz) => { D.yen = D.yen || {}; D.yen[id] = yz ? 0 : (D.yen[id] || 0) + 1; if (yz) D.tur[id] = kazanmaS(id) + 1; sonuc(id, yz, L, soz); };
+const bitir = (id, yz, L, soz) => { if (DN) return denSonuc(id, yz, L, soz); D.yen = D.yen || {}; D.yen[id] = yz ? 0 : (D.yen[id] || 0) + 1; if (yz) D.tur[id] = kazanmaS(id) + 1; sonuc(id, yz, L, soz); };
 
 // ==== 1. TOKAT TALİMİ: oku, kur, savur, kaç ====
 const PEHLIVAN = [['Yamak Bekir', { bas: 'takke', renk: R.kobalt, kaftan: 'hardal', boy: .25, kiv: .3, ten: 1 }], ['Kara Murat', { bas: 'kulah', kaftan: 'mor', boy: .6, kiv: .1, ten: 2, sac: 0, yuz: 1 }], ['Deli Cafer', { bas: 'kavuk', kaftan: 'yesil', boy: .75, kiv: .95, ten: 0, sac: 2, yuz: 2 }], ['Tokmak Hüsrev', { bas: 'takke', renk: R.nar, kaftan: 'fume', boy: .9, kiv: .2, ten: 3, yuz: 1, sakal: 1 }], ['Pala Rüstem', { bas: 'bork', rutbe: 4, kaftan: 'al', desen: 'lale', boy: 1, kiv: .5, ten: 1 }]];
