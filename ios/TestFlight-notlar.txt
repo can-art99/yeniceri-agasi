@@ -1,5 +1,5 @@
 Bu sürümde yeni:
 
-- Mehter: vuruşlar yine marşın notalarını izliyor. Her ezgi cümlesinin vuruşu başka, müzik de tam o notalarda vurguluyor.
-- Yangın: tulumbacı takımı baştan çizildi.
-- Yangın: koşu ve söndürme sesleri yenilendi. Ayak sesleri, "Savulun!" ve "Yangın var!" bağırışları, kırılan testi, tulumba, çöken ev.
+- Yangın: gerçek ses kayıtları yerine oyuna özgü efektler ve mırıltılar geldi. Tulumbacılar koşarken "hey hop, hım hım" diye tempo tutuyor.
+- Mehter: senin vuruşun daha belirgin. Tam vurunca marşın o notasını da sen çalıyorsun, müzik o an geri çekiliyor. Davul, nakkare, tef ve zil sesleri dolgunlaştı.
+- Mehter: tam vuruşta deri dalgalanıyor, takım seninle birlikte zıplıyor.
